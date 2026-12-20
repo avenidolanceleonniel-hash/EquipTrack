@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EquipTrack | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">E</div>
+                <div>
+                    <h2>Equip<span>Track</span></h2>
+                    <small>USTP Equipment System</small>
+                </div>
+            </div>
+
+            <div class="menu-label">MAIN MENU</div>
+
+            <nav class="sidebar-menu">
+
+                <a href="dashboard.html" class="active">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="../pages/students.html">
+                    <i class="fa-solid fa-users"></i>
+                    <span>Students</span>
+                </a>
+
+                <a href="../pages/staff.html">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <span>Staff Accounts</span>
+                </a>
+
+                <a href="../pages/categories.html">
+                    <i class="fa-solid fa-layer-group"></i>
+                    <span>Categories</span>
+                </a>
+
+                <a href="../pages/equipment.html">
+                    <i class="fa-solid fa-computer"></i>
+                    <span>Equipment Inventory</span>
+                </a>
+
+                <div class="menu-label">TRANSACTIONS</div>
+
+                <a href="../pages/borrowing-requests.html">
+                    <i class="fa-solid fa-inbox"></i>
+                    <span>Borrowing Requests</span>
+                </a>
+
+                <a href="../pages/approved-requests.html">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>Approved Requests</span>
+                </a>
+
+                <a href="../pages/release-return.html">
+                    <i class="fa-solid fa-right-left"></i>
+                    <span>Release & Return</span>
+                </a>
+
+                <a href="../pages/time-logs.html">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>Time Logs</span>
+                </a>
+
+                <a href="../pages/payments.html">
+                    <i class="fa-solid fa-wallet"></i>
+                    <span>Payment Management</span>
+                </a>
+
+                <div class="menu-label">SYSTEM</div>
+
+                <a href="../pages/maintenance.html">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                    <span>Maintenance</span>
+                </a>
+
+                <a href="../pages/notifications.html">
+                    <i class="fa-solid fa-bell"></i>
+                    <span>Notifications</span>
+                </a>
+
+                <a href="../pages/reports.html">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Reports</span>
+                </a>
+
+                <a href="../pages/settings.html">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Settings</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="../login.html" id="logoutButton">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <span>Logout</span>
+                </a>
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome back, Administrator!</p>
+                </div>
+
+                <div class="admin-profile">
+                    <div class="notification-icon">
+                        <i class="fa-solid fa-bell"></i>
+                    </div>
+
+                    <div class="profile-avatar">A</div>
+
+                    <div class="profile-info">
+                        <strong>Administrator</strong>
+                        <small>System Admin</small>
+                    </div>
+                </div>
+
+            </header>
+
+            <section class="dashboard-content">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>Overview</h2>
+                        <p>Here's what's happening with your equipment.</p>
+                    </div>
+                </div>
+
+                <!-- STATISTICS -->
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon green">
+                            <i class="fa-solid fa-computer"></i>
+                        </div>
+                        <div>
+                            <p>Total Equipment</p>
+                            <h2 id="totalEquipment">120</h2>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon blue">
+                            <i class="fa-solid fa-box-open"></i>
+                        </div>
+                        <div>
+                            <p>Available</p>
+                            <h2 id="availableEquipment">85</h2>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon orange">
+                            <i class="fa-solid fa-hand-holding"></i>
+                        </div>
+                        <div>
+                            <p>Borrowed</p>
+                            <h2 id="borrowedEquipment">25</h2>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon purple">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <div>
+                            <p>Pending Requests</p>
+                            <h2 id="pendingRequests">10</h2>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- RECENT REQUESTS -->
+                <div class="content-card">
+
+                    <div class="card-header">
+                        <div>
+                            <h2>Recent Borrowing Requests</h2>
+                            <p>Latest equipment borrowing activities</p>
+                        </div>
+
+                        <a href="../pages/borrowing-requests.html">
+                            View All
+                        </a>
+                    </div>
+
+                    <div class="table-wrapper">
+
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Student</th>
+                                    <th>Equipment</th>
+                                    <th>Request Date</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>Lance Avenido</td>
+                                    <td>Laptop 01</td>
+                                    <td>Dec 20, 2026</td>
+                                    <td><span class="status pending">Pending</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>Juan Dela Cruz</td>
+                                    <td>Projector 01</td>
+                                    <td>Dec 20, 2026</td>
+                                    <td><span class="status approved">Approved</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>Maria Santos</td>
+                                    <td>HDMI Cable 01</td>
+                                    <td>Dec 19, 2026</td>
+                                    <td><span class="status rejected">Rejected</span></td>
+                                </tr>
+
+                            </tbody>
+                        </table>
+
+                    </div>
+
+                </div>
+
+                <!-- EQUIPMENT SUMMARY -->
+                <div class="content-card equipment-summary">
+
+                    <div class="card-header">
+                        <div>
+                            <h2>Equipment Summary</h2>
+                            <p>Current equipment distribution</p>
+                        </div>
+                    </div>
+
+                    <div class="summary-list">
+
+                        <div class="summary-item">
+                            <span>Computers & Laptops</span>
+                            <strong>45 units</strong>
+                        </div>
+
+                        <div class="summary-item">
+                            <span>Multimedia Equipment</span>
+                            <strong>30 units</strong>
+                        </div>
+
+                        <div class="summary-item">
+                            <span>Accessories</span>
+                            <strong>25 units</strong>
+                        </div>
+
+                        <div class="summary-item">
+                            <span>Other Equipment</span>
+                            <strong>20 units</strong>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="../js/app.js"></script>
+    <script src="../js/dashboard.js"></script>
+
+</body>
+</html>
