@@ -1,1 +1,145 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #111513;
+    --sidebar: #171d19;
+    --card: #1c241f;
+    --card-hover: #242e27;
+    --border: #303b33;
+    --green: #22c55e;
+    --green-dark: #16a34a;
+    --text: #f1f5f2;
+    --muted: #929d95;
+    --blue: #3b82f6;
+    --orange: #f59e0b;
+    --purple: #a855f7;
+    --red: #ef4444;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', Arial, sans-serif;
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, input, select, textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    background: var(--green);
+    color: #101510;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.brand h2 {
+    font-size: 21px;
+    letter-spacing: -1px;
+}
+
+.brand h2 span {
+    color: var(--green);
+}
+
+.brand small {
+    color: var(--muted);
+    font-size: 10px;
+}
+
+.menu-label {
+    color: #748078;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    margin: 25px 0 12px;
+}
+
+.status {
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.status.pending {
+    background: #493718;
+    color: #fbbf24;
+}
+
+.status.approved {
+    background: #123d27;
+    color: #4ade80;
+}
+
+.status.rejected {
+    background: #451e20;
+    color: #f87171;
+}
+
+.status.processing {
+    background: #1e3353;
+    color: #60a5fa;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+}
+
+th {
+    color: var(--muted);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+}
+
+td {
+    color: #dce4de;
+}
+
+tbody tr:hover {
+    background: rgba(255,255,255,.025);
+}
